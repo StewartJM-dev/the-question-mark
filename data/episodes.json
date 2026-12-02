@@ -1,6 +1,22 @@
 {
   "episodes": [
     {
+      "title": "Matthew 1",
+      "link": "https://podpoint.com/lwbc-lets-connect/matthew-1",
+      "pubDate": "Sun, 29 Nov 2026 23:00:00 +0000",
+      "description": "Series: SEEING JESUS FROM FOUR DIRECTIONS - GOSPELS Message 1 - Matthew (Transition from Old Covenant to the New Covenant) - Matthew 1:1 INTRODUCTION A. Question: B. The Record: C. Number four: MATTHEW'S GOSPEL RECORD A. Transition: B. Human author: Matthew 10:2-3 C. The message: MATTHEW'S KEY WORDS A. A literal Kingdom: Matthew 2:1-2, John 1:11 B. Important truth: Romans 14:17 C. Our part: D. Prophecy: E. Get this: 2 Corinthians 5:21 CONCLUSION A. Clear & Plain",
+      "image": null,
+      "audio": "https://podpoint.com/download/media/2026/9648d62fe934a3f41631ab2b09fb7ac8.mp3"
+    },
+    {
+      "title": "Missionary Dan Ferrell",
+      "link": "https://podpoint.com/lwbc-lets-connect/missionary-dan-ferrell",
+      "pubDate": "Sun, 29 Nov 2026 15:00:00 +0000",
+      "description": "Sermon from LWBC Let's Connect",
+      "image": null,
+      "audio": "https://podpoint.com/download/media/2026/5286cf379f41831f5718e12897d90f3a.mp3"
+    },
+    {
       "title": "Love - The Foundation of Discipleship",
       "link": "https://podpoint.com/lwbc-lets-connect/love",
       "pubDate": "Sun, 22 Nov 2026 15:00:00 +0000",
@@ -783,23 +799,7 @@
       "description": "Sermon from LWBC Let's Connect",
       "image": null,
       "audio": "https://podpoint.com/download/b22a6914d074d53aece128fd5e9ecd64.mp3"
-    },
-    {
-      "title": "Eat For Life",
-      "link": "https://podpoint.com/lwbc-lets-connect/eat-for-life",
-      "pubDate": "Sun, 07 Sep 2025 15:02:49 +0000",
-      "description": "Sermon from LWBC Let's Connect",
-      "image": null,
-      "audio": "https://podpoint.com/download/d63495c1f9d290df0a241e6af1051e8d.mp3"
-    },
-    {
-      "title": "The Lost Sheep",
-      "link": "https://podpoint.com/lwbc-lets-connect/the-lost-sheep",
-      "pubDate": "Sun, 31 Aug 2025 23:01:23 +0000",
-      "description": "Sermon from LWBC Let's Connect",
-      "image": null,
-      "audio": "https://podpoint.com/download/fd4085a4917eb3142a638327857aa84f.mp3"
     }
   ],
-  "fetched_at": "2026-12-01T13:43:01.832475Z"
+  "fetched_at": "2026-12-02T14:46:35.459225Z"
 }
