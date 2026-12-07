@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "title": "Christmas And The Coming Of Christ",
+      "link": "https://podpoint.com/lwbc-lets-connect/christmas-and-the-coming-of-christ",
+      "pubDate": "Mon, 07 Dec 2026 16:38:06 +0000",
+      "description": "Sermon from LWBC Let's Connect",
+      "image": null,
+      "audio": "https://podpoint.com/download/media/2026/adb4dafca5db53322ed4c3ed21b4b8d3.mp3"
+    },
+    {
       "title": "Matthew 1",
       "link": "https://podpoint.com/lwbc-lets-connect/matthew-1",
       "pubDate": "Sun, 29 Nov 2026 23:00:00 +0000",
@@ -791,15 +799,7 @@
       "description": "Please join me as I share some thoughts about the thought provoking question \" Why Don't We Go To Church When We Are Asking Others To Come To Church\". Then join me in taking the personal challenge to answer the question and think about your priorities when it comes to being at church.",
       "image": null,
       "audio": "https://podpoint.com/download/3c64ca94b6722841ecbeee2c80cc963d.mp3"
-    },
-    {
-      "title": "Women Of Worth",
-      "link": "https://podpoint.com/lwbc-lets-connect/women-of-worth",
-      "pubDate": "Sun, 14 Sep 2025 15:09:46 +0000",
-      "description": "Sermon from LWBC Let's Connect",
-      "image": null,
-      "audio": "https://podpoint.com/download/b22a6914d074d53aece128fd5e9ecd64.mp3"
     }
   ],
-  "fetched_at": "2026-12-07T05:45:06.105975Z"
+  "fetched_at": "2026-12-07T18:09:49.558101Z"
 }
