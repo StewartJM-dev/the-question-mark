@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "title": "When God Fooled Satan At Christmas",
+      "link": "https://podpoint.com/lwbc-lets-connect/when-god-fooled-satan-at-christmas",
+      "pubDate": "Mon, 14 Dec 2026 12:27:32 +0000",
+      "description": "Sermon from LWBC Let's Connect",
+      "image": null,
+      "audio": "https://podpoint.com/download/media/2026/ee5484955a6b83c102cba9af11f2c9a0.mp3"
+    },
+    {
       "title": "Christmas And The Coming Of Christ",
       "link": "https://podpoint.com/lwbc-lets-connect/christmas-and-the-coming-of-christ",
       "pubDate": "Mon, 07 Dec 2026 16:38:06 +0000",
@@ -791,15 +799,7 @@
       "description": "Sermon from LWBC Let's Connect",
       "image": null,
       "audio": "https://podpoint.com/download/cbeef295415cc7483e2b36cdbace22ed.mp3"
-    },
-    {
-      "title": "The Question We're Afraid To Ask",
-      "link": "https://podpoint.com/lwbc-lets-connect/the-question-were-afraid-to-ask",
-      "pubDate": "Sun, 14 Sep 2025 20:12:59 +0000",
-      "description": "Please join me as I share some thoughts about the thought provoking question \" Why Don't We Go To Church When We Are Asking Others To Come To Church\". Then join me in taking the personal challenge to answer the question and think about your priorities when it comes to being at church.",
-      "image": null,
-      "audio": "https://podpoint.com/download/3c64ca94b6722841ecbeee2c80cc963d.mp3"
     }
   ],
-  "fetched_at": "2026-12-14T11:58:50.497165Z"
+  "fetched_at": "2026-12-15T09:48:50.245914Z"
 }
