@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "title": "Heaven's Greatest Message Of Hope",
+      "link": "https://podpoint.com/lwbc-lets-connect/heavens-greatest-message-of-hope",
+      "pubDate": "Mon, 21 Dec 2026 02:55:50 +0000",
+      "description": "Sermon from LWBC Let's Connect",
+      "image": null,
+      "audio": "https://podpoint.com/download/media/2026/3d1745165b5dbd4d5c4ca24214f82758.mp3"
+    },
+    {
       "title": "When God Fooled Satan At Christmas",
       "link": "https://podpoint.com/lwbc-lets-connect/when-god-fooled-satan-at-christmas",
       "pubDate": "Mon, 14 Dec 2026 12:27:32 +0000",
@@ -791,15 +799,7 @@
       "description": "Sermon from LWBC Let's Connect",
       "image": null,
       "audio": "https://podpoint.com/download/c2015c337c5a4790e5b4f97879830830.mp3"
-    },
-    {
-      "title": "The Lost Silver",
-      "link": "https://podpoint.com/lwbc-lets-connect/the-lost-silver",
-      "pubDate": "Sun, 14 Sep 2025 23:01:20 +0000",
-      "description": "Sermon from LWBC Let's Connect",
-      "image": null,
-      "audio": "https://podpoint.com/download/cbeef295415cc7483e2b36cdbace22ed.mp3"
     }
   ],
-  "fetched_at": "2026-12-20T20:59:13.527912Z"
+  "fetched_at": "2026-12-21T03:37:27.331659Z"
 }
